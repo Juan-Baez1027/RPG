@@ -176,7 +176,7 @@ def main():
         elif cmd == "inv":
             player.show_inventory()
             ans = input("equip something? type item name or skip > ").strip()
-            # super basic equip logic, only handles the starting gear names
+            # only handles the starting gear names
             if ans == "Rusty Sword":
                 player.weapon = ("Rusty Sword", 3)
                 print("equipped rusty sword")
